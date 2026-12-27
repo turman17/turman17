@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 932 76" width="932" height="76" role="img" aria-label="i write code, build things, and occasionally they work."><title>i write code, build things, and occasionally they work.</title>
+<defs><filter id="w" filterUnits="userSpaceOnUse" x="0" y="0" width="932" height="76"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="1" result="n"><animate attributeName="seed" values="1;2;3" calcMode="discrete" dur=".9s" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
+<g filter="url(#w)" fill="none" stroke="#f0f6fc" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(10.0 44.2) rotate(-3.2)">
+<path d="M2 -19Q1 -8 3 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="0.40s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.40s" dur="0.03s" fill="freeze"/></path>
+<path d="M2 -28l.6 1" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="0.45s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.45s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(32.0 44.7) rotate(-2.8)">
+<path d="M1 -19Q3 -8 5 0Q8 -6 10 -14Q12 -6 15 0Q18 -8 20 -19" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="0.54s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.54s" dur="0.08s" fill="freeze"/></path>
+</g>
+<g transform="translate(57.0 43.6) rotate(-0.8)">
+<path d="M2 -19Q1 -8 2 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="0.63s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.63s" dur="0.03s" fill="freeze"/></path>
+<path d="M2 -10Q5 -20 12 -18" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="0.68s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.68s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(73.0 46.3) rotate(2.4)">
+<path d="M2 -19Q1 -8 3 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="0.72s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.72s" dur="0.03s" fill="freeze"/></path>
+<path d="M2 -28l.6 1" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="0.77s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.77s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(82.0 45.8) rotate(-2.2)">
+<path d="M6 -31Q4 -12 6 -3Q8 1 12 -2" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="0.81s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.81s" dur="0.04s" fill="freeze"/></path>
+<path d="M0 -20Q6 -21 12 -20" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="0.87s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.87s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(99.0 45.1) rotate(-1.8)">
+<path d="M2 -10Q9 -9 14 -13Q13 -21 7 -20Q0 -17 2 -7Q5 2 15 -4" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="0.91s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.91s" dur="0.07s" fill="freeze"/></path>
+</g>
+<g transform="translate(132.0 44.0) rotate(-3.2)">
+<path d="M14 -16Q8 -23 3 -14Q-1 -3 6 0Q11 1 15 -4" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.05s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.05s" dur="0.06s" fill="freeze"/></path>
+</g>
+<g transform="translate(151.0 44.1) rotate(3.4)">
+<path d="M8 -20Q0 -19 1 -9Q2 1 9 0Q17 -2 15 -11Q14 -20 7 -20" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.12s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.12s" dur="0.08s" fill="freeze"/></path>
+</g>
+<g transform="translate(171.0 46.1) rotate(2.5)">
+<path d="M14 -16Q8 -22 3 -14Q-1 -3 5 0Q11 1 14 -8" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.22s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.22s" dur="0.06s" fill="freeze"/></path>
+<path d="M15 -37Q14 -18 16 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.29s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.29s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(193.0 46.0) rotate(-2.5)">
+<path d="M2 -10Q9 -9 14 -13Q13 -21 7 -20Q0 -17 2 -7Q5 2 15 -4" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.34s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.34s" dur="0.07s" fill="freeze"/></path>
+</g>
+<g transform="translate(213.0 44.4) rotate(1.0)">
+<path d="M3 -2Q3 3 0 7" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.43s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.43s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(235.0 45.7) rotate(2.8)">
+<path d="M2 -37Q1 -18 2 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.53s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.53s" dur="0.04s" fill="freeze"/></path>
+<path d="M2 -11Q8 -22 14 -14Q18 -3 9 0Q4 1 2 -4" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.58s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.58s" dur="0.06s" fill="freeze"/></path>
+</g>
+<g transform="translate(256.0 46.2) rotate(-3.3)">
+<path d="M2 -19Q0 -2 6 0Q12 0 13 -12" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.66s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.66s" dur="0.05s" fill="freeze"/></path>
+<path d="M13 -19Q12 -8 15 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.72s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.72s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(275.0 45.3) rotate(1.4)">
+<path d="M2 -19Q1 -8 3 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.77s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.77s" dur="0.03s" fill="freeze"/></path>
+<path d="M2 -28l.6 1" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.81s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.81s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(284.0 45.0) rotate(-2.6)">
+<path d="M2 -37Q1 -16 3 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.86s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.86s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(293.0 44.9) rotate(-3.3)">
+<path d="M14 -16Q8 -22 3 -14Q-1 -3 5 0Q11 1 14 -8" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.91s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.91s" dur="0.06s" fill="freeze"/></path>
+<path d="M15 -37Q14 -18 16 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="1.98s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.98s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(328.0 46.4) rotate(2.9)">
+<path d="M6 -31Q4 -12 6 -3Q8 1 12 -2" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.09s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.09s" dur="0.04s" fill="freeze"/></path>
+<path d="M0 -20Q6 -21 12 -20" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.15s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.15s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(345.0 45.2) rotate(-1.6)">
+<path d="M2 -37Q1 -18 2 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.19s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.19s" dur="0.04s" fill="freeze"/></path>
+<path d="M2 -10Q8 -22 13 -16Q15 -10 14 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.25s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.25s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(365.0 46.3) rotate(0.6)">
+<path d="M2 -19Q1 -8 3 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.31s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.31s" dur="0.03s" fill="freeze"/></path>
+<path d="M2 -28l.6 1" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.35s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.35s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(374.0 46.2) rotate(2.8)">
+<path d="M2 -19Q1 -8 2 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.40s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.40s" dur="0.03s" fill="freeze"/></path>
+<path d="M2 -11Q8 -23 12 -16Q14 -9 13 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.44s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.44s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(393.0 45.0) rotate(-0.7)">
+<path d="M14 -17Q7 -23 3 -14Q0 -4 6 -2Q12 -2 14 -12" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.50s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.50s" dur="0.06s" fill="freeze"/></path>
+<path d="M14 -19Q15 -2 13 7Q9 14 2 9" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.57s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.57s" dur="0.05s" fill="freeze"/></path>
+</g>
+<g transform="translate(414.0 45.3) rotate(-0.6)">
+<path d="M12 -17Q6 -23 2 -16Q2 -11 8 -10Q14 -6 9 -1Q5 2 0 -3" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.63s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.63s" dur="0.06s" fill="freeze"/></path>
+</g>
+<g transform="translate(431.0 43.9) rotate(-1.6)">
+<path d="M3 -2Q3 3 0 7" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.71s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.71s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(453.0 46.0) rotate(-3.7)">
+<path d="M15 -17Q8 -23 3 -15Q-1 -4 5 0Q11 2 15 -9" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.80s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.80s" dur="0.06s" fill="freeze"/></path>
+<path d="M15 -19Q14 -6 18 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.88s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.88s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(475.0 43.5) rotate(1.0)">
+<path d="M2 -19Q1 -8 2 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.92s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.92s" dur="0.03s" fill="freeze"/></path>
+<path d="M2 -11Q8 -23 12 -16Q14 -9 13 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="2.97s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="2.97s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(494.0 44.3) rotate(0.3)">
+<path d="M14 -16Q8 -22 3 -14Q-1 -3 5 0Q11 1 14 -8" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="3.03s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="3.03s" dur="0.06s" fill="freeze"/></path>
+<path d="M15 -37Q14 -18 16 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="3.10s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="3.10s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(529.0 44.9) rotate(-1.3)">
+<path d="M8 -20Q0 -19 1 -9Q2 1 9 0Q17 -2 15 -11Q14 -20 7 -20" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="3.76s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="3.76s" dur="0.08s" fill="freeze"/></path>
+</g>
+<g transform="translate(549.0 46.6) rotate(-2.4)">
+<path d="M14 -16Q8 -23 3 -14Q-1 -3 6 0Q11 1 15 -4" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="3.85s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="3.85s" dur="0.06s" fill="freeze"/></path>
+</g>
+<g transform="translate(568.0 44.7) rotate(-2.4)">
+<path d="M14 -16Q8 -23 3 -14Q-1 -3 6 0Q11 1 15 -4" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="3.92s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="3.92s" dur="0.06s" fill="freeze"/></path>
+</g>
+<g transform="translate(587.0 45.4) rotate(-1.8)">
+<path d="M15 -17Q8 -23 3 -15Q-1 -4 5 0Q11 2 15 -9" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="3.99s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="3.99s" dur="0.06s" fill="freeze"/></path>
+<path d="M15 -19Q14 -6 18 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.07s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.07s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(609.0 44.5) rotate(2.0)">
+<path d="M12 -17Q6 -23 2 -16Q2 -11 8 -10Q14 -6 9 -1Q5 2 0 -3" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.11s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.11s" dur="0.06s" fill="freeze"/></path>
+</g>
+<g transform="translate(626.0 44.4) rotate(0.5)">
+<path d="M2 -19Q1 -8 3 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.19s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.19s" dur="0.03s" fill="freeze"/></path>
+<path d="M2 -28l.6 1" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.23s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.23s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(635.0 46.3) rotate(-3.2)">
+<path d="M8 -20Q0 -19 1 -9Q2 1 9 0Q17 -2 15 -11Q14 -20 7 -20" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.28s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.28s" dur="0.08s" fill="freeze"/></path>
+</g>
+<g transform="translate(655.0 43.6) rotate(-2.2)">
+<path d="M2 -19Q1 -8 2 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.37s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.37s" dur="0.03s" fill="freeze"/></path>
+<path d="M2 -11Q8 -23 12 -16Q14 -9 13 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.41s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.41s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(674.0 45.8) rotate(0.9)">
+<path d="M15 -17Q8 -23 3 -15Q-1 -4 5 0Q11 2 15 -9" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.47s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.47s" dur="0.06s" fill="freeze"/></path>
+<path d="M15 -19Q14 -6 18 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.55s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.55s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(696.0 44.2) rotate(-1.4)">
+<path d="M2 -37Q1 -16 3 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.59s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.59s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(705.0 44.0) rotate(-0.3)">
+<path d="M2 -37Q1 -16 3 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.65s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.65s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(714.0 43.5) rotate(1.6)">
+<path d="M1 -19Q3 -9 7 -6" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.70s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.70s" dur="0.03s" fill="freeze"/></path>
+<path d="M14 -19Q10 0 2 12" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.75s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.75s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(746.0 46.3) rotate(3.6)">
+<path d="M6 -31Q4 -12 6 -3Q8 1 12 -2" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.85s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.85s" dur="0.04s" fill="freeze"/></path>
+<path d="M0 -20Q6 -21 12 -20" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.91s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.91s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(763.0 45.8) rotate(3.7)">
+<path d="M2 -37Q1 -18 2 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="4.95s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="4.95s" dur="0.04s" fill="freeze"/></path>
+<path d="M2 -10Q8 -22 13 -16Q15 -10 14 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="5.01s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="5.01s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(783.0 43.5) rotate(-1.7)">
+<path d="M2 -10Q9 -9 14 -13Q13 -21 7 -20Q0 -17 2 -7Q5 2 15 -4" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="5.07s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="5.07s" dur="0.07s" fill="freeze"/></path>
+</g>
+<g transform="translate(803.0 46.5) rotate(2.2)">
+<path d="M1 -19Q3 -9 7 -6" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="5.16s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="5.16s" dur="0.03s" fill="freeze"/></path>
+<path d="M14 -19Q10 0 2 12" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="5.20s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="5.20s" dur="0.04s" fill="freeze"/></path>
+</g>
+<g transform="translate(835.0 44.7) rotate(3.5)">
+<path d="M1 -19Q3 -8 5 0Q8 -6 10 -14Q12 -6 15 0Q18 -8 20 -19" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="5.30s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="5.30s" dur="0.08s" fill="freeze"/></path>
+</g>
+<g transform="translate(860.0 45.4) rotate(2.5)">
+<path d="M8 -20Q0 -19 1 -9Q2 1 9 0Q17 -2 15 -11Q14 -20 7 -20" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="5.39s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="5.39s" dur="0.08s" fill="freeze"/></path>
+</g>
+<g transform="translate(880.0 44.3) rotate(-2.5)">
+<path d="M2 -19Q1 -8 2 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="5.49s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="5.49s" dur="0.03s" fill="freeze"/></path>
+<path d="M2 -10Q5 -20 12 -18" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="5.53s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="5.53s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(896.0 44.8) rotate(-2.9)">
+<path d="M2 -37Q1 -18 2 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="5.58s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="5.58s" dur="0.04s" fill="freeze"/></path>
+<path d="M13 -19Q8 -12 2 -9Q8 -6 14 0" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="5.63s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="5.63s" dur="0.03s" fill="freeze"/></path>
+</g>
+<g transform="translate(915.0 44.6) rotate(3.7)">
+<path d="M2 -1l.6 .6" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0"><set attributeName="opacity" to="1" begin="5.68s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="5.68s" dur="0.03s" fill="freeze"/></path>
+</g>
+<path d="M529 63Q631 57 733 61Q631 62 543 68Q631 64 723 68" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1" opacity="0" stroke="#ff6a45"><set attributeName="opacity" to="1" begin="6.03s" fill="freeze"/><animate attributeName="stroke-dashoffset" from="1" to="0" begin="6.03s" dur="0.60s" fill="freeze"/></path>
+</g></svg>

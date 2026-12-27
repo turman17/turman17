@@ -1,5 +1,8 @@
 
-  <i>i write code, build things, and occasionally they work.</i>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.svg">
+  <img src="assets/tagline-light.svg" width="640" alt="i write code, build things, and occasionally they work." />
+</picture>
 
 - 🧠 Building AI-driven systems — **Machine Learning, Computer Vision & Agent:driven pipelines**
 
@@ -13,7 +16,11 @@
 
 - 🇺🇦 Made in Ukraine
 
+<img src="assets/koi.svg" width="100%" alt="A koi fish swimming" />
+
 ---
+
+<img src="assets/koi-blue.svg" align="right" width="50%" alt="A blue koi fish swimming" />
 
 ### Things I mess around with
 
