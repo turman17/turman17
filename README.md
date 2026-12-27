@@ -5,22 +5,13 @@
 </picture>
 
 - 🧠 Building AI-driven systems — **Machine Learning, Computer Vision & Agent:driven pipelines**
-
 - 🌱 Trained in **Machine Learning, Neural Networks & Reinforcement Learning**
-
 - 🏆 **Uniswap Prize Winner** @ETHGlobal Lisbon 2026 — **Peregrine**
-
-- 📝 Sometimes writing on [Medium](https://medium.com/@turman1701) and [HackerNoon](https://hackernoon.com/u/turman17)
-
+- <img src="assets/koi.svg" align="right" width="45%" alt="A koi fish swimming" />📝 Sometimes writing on [Medium](https://medium.com/@turman1701) and [HackerNoon](https://hackernoon.com/u/turman17)
 - 📫 Reach me at **turman1701@gmail.com**
-
 - 🇺🇦 Made in Ukraine
 
-<img src="assets/koi.svg" width="100%" alt="A koi fish swimming" />
-
----
-
-<img src="assets/koi-blue.svg" align="right" width="50%" alt="A blue koi fish swimming" />
+<img src="assets/koi-blue.svg" align="right" width="58%" alt="A blue koi fish swimming" />
 
 ### Things I mess around with
 
