@@ -7,7 +7,7 @@
 - 🧠 Building AI-driven systems — **Machine Learning, Computer Vision & Agent:driven pipelines**
 - 🌱 Trained in **Machine Learning, Neural Networks & Reinforcement Learning**
 - 🏆 **Uniswap Prize Winner** @ETHGlobal Lisbon 2026 — **Peregrine**
-- <img src="assets/koi.svg" align="right" width="45%" alt="A koi fish swimming" />📝 Sometimes writing on [Medium](https://medium.com/@turman1701) and [HackerNoon](https://hackernoon.com/u/turman17)
+- <img src="assets/koi.svg" align="right" width="45%" alt="A koi fish swimming" />📝 Sometimes writing on [HackerNoon](https://hackernoon.com/u/turman17)
 - 📫 Reach me at **turman1701@gmail.com**
 - 🇺🇦 Made in Ukraine
 
